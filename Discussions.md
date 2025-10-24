@@ -41,3 +41,23 @@
     - Cons: Incompatible with Firebase's free NoSQL database management system; requires a rigid scheme (slower development).
 
     - Decision: We will stick with Firebase instead of using an SQL system. This application has <400 records, won't scale much more, and does not need advanced queries.
+
+### Topic 3: Frontend Framework
+
+- We need a user interface for employees and managers to access and use the application.
+
+- Potential Solution 1: Flutter and Dart
+
+    - Pros: Flutter is a clean and well documented UI framework with a rich set of pre-made components. Supports a build once, use everywhere feature where a single codebase can create applications for 6 different platforms (including web and iOS). 
+
+    - Cons: Limited 3rd party libraries. A higher learning curve since 4 team members have never used Dart or Flutter before. 
+
+    - Decision: We will not be using Dart and Flutter
+
+Potential Solution 2: React.js and JavaScript
+
+    - Pros: Team is more experienced with React and JS. Very large set of 3rd party libraries.
+
+    - Cons: Not a framework, but a library, requiring additional external tools and libraries that may complicate development. Only supports 1 platform (web). 
+
+    - Decision: We will use React.js and JavaScript to build our frontend UI.
