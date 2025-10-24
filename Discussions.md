@@ -42,7 +42,7 @@
 
     - Decision: We will stick with Firebase instead of using an SQL system. This application has <400 records, won't scale much more, and does not need advanced queries.
 
-### Topic 3: Frontend Framework
+### Topic 3: Frontend Tools
 
 - We need a user interface for employees and managers to access and use the application.
 
@@ -54,7 +54,7 @@
 
     - Decision: We will not be using Dart and Flutter
 
-Potential Solution 2: React.js and JavaScript
+- Potential Solution 2: React.js and JavaScript
 
     - Pros: Team is more experienced with React and JS. Very large set of 3rd party libraries.
 
